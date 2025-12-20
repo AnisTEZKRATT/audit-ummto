@@ -1,0 +1,280 @@
+└─$ wpscan --url https://www.ummto.dz/ --enumerate u,m,at,ap,dbe,cb, --api-token *********************************************** --random-user-agent 
+
+_______________________________________________________________
+         __          _______   _____
+         \ \        / /  __ \ / ____|
+          \ \  /\  / /| |__) | (___   ___  __ _ _ __ ®
+           \ \/  \/ / |  ___/ \___ \ / __|/ _` | '_ \
+            \  /\  /  | |     ____) | (__| (_| | | | |
+             \/  \/   |_|    |_____/ \___|\__,_|_| |_|
+
+         WordPress Security Scanner by the WPScan Team
+                         Version 3.8.28
+       Sponsored by Automattic - https://automattic.com/
+       @_WPScan_, @ethicalhack3r, @erwan_lr, @firefart
+_______________________________________________________________
+
+
+[+] URL: https://www.ummto.dz/ [224.0.0.1]
+[+] Started: Fri Dec 19 17:21:10 2025
+
+Interesting Finding(s):
+
+[+] Headers
+ | Interesting Entries:
+ |  - Server: Apache
+ |  - Referrer-Policy: strict-origin
+ |  - X-DNS-Prefetch-Control: on
+ |  - Permissions-Policy: private-state-token-redemption=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com"), private-state-token-issuance=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com")
+ |  - X-LiteSpeed-Cache-Control: public,max-age=604800
+ |  - X-LiteSpeed-Tag: 5dd_front,5dd_URL.6666cd76f96956469e7be39d750cc7d9,5dd_F,5dd_Po.70754,5dd_PGS,5dd_guest,5dd_,5dd_MIN.e4a5b381d820f4afe77068c7004c5de0.css,5dd_MIN.876c65bdd4ac67aa09847e9ea3f12d49.js
+ | Found By: Headers (Passive Detection)
+ | Confidence: 100%
+
+[+] XML-RPC seems to be enabled: https://www.ummto.dz/xmlrpc.php
+ | Found By: Link Tag (Passive Detection)
+ | Confidence: 30%
+ | References:
+ |  - http://codex.wordpress.org/XML-RPC_Pingback_API
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_ghost_scanner/
+ |  - https://www.rapid7.com/db/modules/auxiliary/dos/http/wordpress_xmlrpc_dos/
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_xmlrpc_login/
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_pingback_access/
+
+[+] This site has 'Must Use Plugins': https://www.ummto.dz/wp-content/mu-plugins/
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 80%
+ | Reference: http://codex.wordpress.org/Must_Use_Plugins
+
+[+] The external WP-Cron seems to be enabled: https://www.ummto.dz/wp-cron.php
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 60%
+ | References:
+ |  - https://www.iplocation.net/defend-wordpress-from-ddos
+ |  - https://github.com/wpscanteam/wpscan/issues/1299
+
+[+] WordPress version 6.9 identified (Latest, released on 2025-12-02).
+ | Found By: Rss Generator (Passive Detection)
+ |  - https://www.ummto.dz/feed/, <generator>https://wordpress.org/?v=6.9</generator>
+ |  - https://www.ummto.dz/comments/feed/, <generator>https://wordpress.org/?v=6.9</generator>
+
+[+] WordPress theme in use: Divi
+ | Location: https://www.ummto.dz/wp-content/themes/Divi/
+ | Latest Version: 4.27.5 (up to date)
+ | Last Updated: 2025-12-06T00:00:00.000Z
+ | Readme: https://www.ummto.dz/wp-content/themes/Divi/README.md
+ | Style URL: https://www.ummto.dz/wp-content/themes/Divi/style.css
+ | Style Name: Divi
+ | Style URI: http://www.elegantthemes.com/gallery/divi/
+ | Description: Smart. Flexible. Beautiful. Divi is the most powerful theme in our collection....
+ | Author: Elegant Themes
+ | Author URI: http://www.elegantthemes.com
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | Version: 4.27.5 (80% confidence)
+ | Found By: Style (Passive Detection)
+ |  - https://www.ummto.dz/wp-content/themes/Divi/style.css, Match: 'Version: 4.27.5'
+
+[+] Enumerating All Plugins (via Passive Methods)
+[+] Checking Plugin Versions (via Passive and Aggressive Methods)
+
+[i] Plugin(s) Identified:
+
+[+] *
+ | Location: https://www.ummto.dz/wp-content/plugins/*/
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | The version could not be determined.
+
+[+] 3d-flipbook-dflip-lite
+ | Location: https://www.ummto.dz/wp-content/plugins/3d-flipbook-dflip-lite/
+ | Latest Version: 2.4.20 (up to date)
+ | Last Updated: 2025-12-04T13:58:00.000Z
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | Version: 2.4.20 (80% confidence)
+ | Found By: Readme - Stable Tag (Aggressive Detection)
+ |  - https://www.ummto.dz/wp-content/plugins/3d-flipbook-dflip-lite/readme.txt
+
+[+] google-analytics-for-wordpress
+ | Location: https://www.ummto.dz/wp-content/plugins/google-analytics-for-wordpress/
+ | Latest Version: 9.11.0 (up to date)
+ | Last Updated: 2025-12-18T14:59:00.000Z
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | Version: 9.11.0 (100% confidence)
+ | Found By: Readme - Stable Tag (Aggressive Detection)
+ |  - https://www.ummto.dz/wp-content/plugins/google-analytics-for-wordpress/readme.txt
+ | Confirmed By: Readme - ChangeLog Section (Aggressive Detection)
+ |  - https://www.ummto.dz/wp-content/plugins/google-analytics-for-wordpress/readme.txt
+
+[+] litespeed-cache
+ | Location: https://www.ummto.dz/wp-content/plugins/litespeed-cache/
+ | Latest Version: 7.7 (up to date)
+ | Last Updated: 2025-12-16T19:04:00.000Z
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | Version: 7.7 (100% confidence)
+ | Found By: Readme - Stable Tag (Aggressive Detection)
+ |  - https://www.ummto.dz/wp-content/plugins/litespeed-cache/readme.txt
+ | Confirmed By: Readme - ChangeLog Section (Aggressive Detection)
+ |  - https://www.ummto.dz/wp-content/plugins/litespeed-cache/readme.txt
+
+[+] wpappninja
+ | Location: https://www.ummto.dz/wp-content/plugins/wpappninja/
+ | Latest Version: 11.75
+ | Last Updated: 2025-12-02T15:54:00.000Z
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | [!] 9 vulnerabilities identified:
+ |
+ | [!] Title: WPMobile.App < 11.14 - Contributor+ Stored XSS
+ |     Fixed in: 11.14
+ |     References:
+ |      - https://wpscan.com/vulnerability/57fb2a84-e5e3-4bed-a747-709d71464b41
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-22702
+ |
+ | [!] Title: WPMobile.App < 11.19 - Admin+ Stored XSS
+ |     Fixed in: 11.19
+ |     References:
+ |      - https://wpscan.com/vulnerability/7081033d-5e4d-488c-b4af-c6c97bf57f6d
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-26010
+ |
+ | [!] Title: WPMobile.App < 11.21 - Admin+ Stored XSS
+ |     Fixed in: 11.21
+ |     References:
+ |      - https://wpscan.com/vulnerability/68889981-67ff-438d-a2ac-126fa0cb2385
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-28932
+ |
+ | [!] Title: WPMobile.App — Android and iOS Mobile Application < 11.42 - Reflected Cross-Site Scripting
+ |     Fixed in: 11.42
+ |     References:
+ |      - https://wpscan.com/vulnerability/5a43ff23-cc7a-4b2b-97b5-a8edc87d2dcb
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-35694
+ |      - https://www.wordfence.com/threat-intel/vulnerabilities/id/699a83e0-1b92-4f16-9e8f-40576afaaa01
+ |
+ | [!] Title: WPMobile.App < 11.49 - Reflected Cross-Site Scripting
+ |     Fixed in: 11.49
+ |     References:
+ |      - https://wpscan.com/vulnerability/60e59faf-5909-4b61-8609-d121d97abc75
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-43933
+ |      - https://www.wordfence.com/threat-intel/vulnerabilities/id/54212d4d-5ff7-4ca4-82f5-10ade4c4a1c0
+ |
+ | [!] Title: WPMobile.App < 11.51 - Reflected Cross-Site Scripting
+ |     Fixed in: 11.51
+ |     References:
+ |      - https://wpscan.com/vulnerability/b262ee50-a521-427b-8f66-0e3c55087afb
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-47349
+ |      - https://www.wordfence.com/threat-intel/vulnerabilities/id/1aea4732-9e7d-406f-b848-ff223104f176
+ |
+ | [!] Title: WPMobile.App — Android and iOS Mobile Application < 11.53 - Unauthenticated Arbitrary Shortcode Execution
+ |     Fixed in: 11.53
+ |     References:
+ |      - https://wpscan.com/vulnerability/35d6828d-b339-4fd7-9fd8-55697e639454
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-12420
+ |      - https://www.wordfence.com/threat-intel/vulnerabilities/id/3ad03e3f-fb3e-4a80-9eea-d24459ed62b8
+ |
+ | [!] Title: WPMobile.App < 11.57 - Open Redirect via 'redirect' Parameter
+ |     Fixed in: 11.57
+ |     References:
+ |      - https://wpscan.com/vulnerability/c49a0a75-517b-4ed5-9700-486260c09519
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-13888
+ |      - https://www.wordfence.com/threat-intel/vulnerabilities/id/a139f0fc-f3e0-4759-aa8d-ba138e5ccc87
+ |
+ | [!] Title: WPMobile.App < 11.72 - Unauthenticated Stored Cross-Site Scripting
+ |     Fixed in: 11.72
+ |     References:
+ |      - https://wpscan.com/vulnerability/e88b1c83-dd6a-44b8-b2cc-4b4de86bb992
+ |      - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-62074
+ |      - https://www.wordfence.com/threat-intel/vulnerabilities/id/0aca6ac7-2002-4099-a17e-91f47b56b660
+ |
+ | The version could not be determined.
+
+[+] Enumerating All Themes (via Passive and Aggressive Methods)
+[+] Checking Theme Versions (via Passive and Aggressive Methods)
+
+
+[i] Theme(s) Identified:
+
+[+] Divi
+ | Location: https://www.ummto.dz/wp-content/themes/Divi/
+ | Latest Version: 4.27.5 (up to date)
+ | Last Updated: 2025-12-06T00:00:00.000Z
+ | Readme: https://www.ummto.dz/wp-content/themes/Divi/README.md
+ | Style URL: https://www.ummto.dz/wp-content/themes/Divi/style.css
+ | Style Name: Divi
+ | Style URI: http://www.elegantthemes.com/gallery/divi/
+ | Description: Smart. Flexible. Beautiful. Divi is the most powerful theme in our collection....
+ | Author: Elegant Themes
+ | Author URI: http://www.elegantthemes.com
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By:
+ |  Urls In 404 Page (Passive Detection)
+ |  Known Locations (Aggressive Detection)
+ |   - https://www.ummto.dz/wp-content/themes/Divi/, status: 500
+ |
+ | Version: 4.27.5 (80% confidence)
+ | Found By: Style (Aggressive Detection)
+ |  - https://www.ummto.dz/wp-content/themes/Divi/style.css, Match: 'Version: 4.27.5'
+
+[+] Divi-child
+ | Location: https://www.ummto.dz/wp-content/themes/Divi-child/
+ | Style URL: https://www.ummto.dz/wp-content/themes/Divi-child/style.css
+ | Style Name: Divi Child
+ | Description: Divi Child Theme...
+ | Author: BELAID Ali
+ | Author URI: https://www.ummto.dz/
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By:
+ |  Urls In 404 Page (Passive Detection)
+ |  Known Locations (Aggressive Detection)
+ |   - https://www.ummto.dz/wp-content/themes/Divi-child/, status: 403
+ |
+ | The version could not be determined.
+
+[+] Enumerating Config Backups (via Passive and Aggressive Methods)
+
+[i] No Config Backups Found.
+
+[+] Enumerating DB Exports (via Passive and Aggressive Methods)
+
+[i] No DB Exports Found.
+
+[+] Enumerating Medias (via Passive and Aggressive Methods) (Permalink setting must be set to "Plain" for those to be detected)
+ Brute Forcing Attachment IDs - Time: 00:00:14 <=========================================================================================================================================================> (100 / 100) 100.00% Time: 00:00:14
+
+[i] No Medias Found.
+
+[+] Enumerating Users (via Passive and Aggressive Methods)
+ Brute Forcing Author IDs - Time: 00:00:02 <===============================================================================================================================================================> (10 / 10) 100.00% Time: 00:00:02
+
+[i] User(s) Identified:
+
+[+] novas novas
+ | Found By: Rss Generator (Passive Detection)
+ | Confirmed By: Rss Generator (Aggressive Detection)
+
+[+] said cheklat
+ | Found By: Rss Generator (Passive Detection)
+ | Confirmed By: Rss Generator (Aggressive Detection)
+
+[proxychains] Dynamic chain  ...  127.0.0.1:9050  ...  wpscan.com:443  ...  OK
+[+] WPScan DB API OK
+ | Plan: free
+ | Requests Done (during the scan): 9
+ | Requests Remaining: 9
+
